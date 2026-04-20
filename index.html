@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Portfolio | Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <div id="cursor-follower"></div>
+  <div id="page-loader">
+    <div class="loader-content">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+  <div id="bg-glow"></div>
+  <div id="app">
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">UMAIR ALl</div>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn-primary-sm">Let's Talk</button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="reveal-text">React Native Developer & <span class="gradient-text">App Innovator</span></h1>
+          <p class="hero-subtitle">Full Stack Developer specializing in AI-integrated mobile and web applications with
+            Expo and Firebase.</p>
+          <div class="hero-btns">
+            <a href="#projects" class="btn-primary">View My Work</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bg-glow"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container grid-2">
+        <div class="about-image">
+          <div class="image-wrapper glass">
+            <img src="/profile.jpeg" alt="Profile" id="profile-img">
+          </div>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">About Me</h2>
+          <p>I am a Full Stack Developer passionate about merging cutting-edge AI with intuitive design. With a strong
+            foundation in React, Expo, and Firebase, I specialize in creating seamless digital solutions that solve
+            real-world problems. My work focuses on building immersive, user-centric platforms that leverage
+            intelligence to enhance human experiences.</p>
+          <div class="stats-grid">
+            <div class="stat-card glass">
+              <h3>1+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-card glass">
+              <h3>15+</h3>
+              <p>AI Integrated Apps</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="section-title centered">Expertise & <span class="gradient-text">Skills</span></h2>
+        <div class="skills-grid">
+          <a href="detail.html?id=frontend" class="card-link skill-card glass">
+            <div class="skill-icon">🚀</div>
+            <h3>Frontend</h3>
+            <p>React, HTML5, CSS3, JavaScript (ES6+)</p>
+          </a>
+          <a href="detail.html?id=mobile" class="card-link skill-card glass">
+            <div class="skill-icon">📱</div>
+            <h3>Mobile</h3>
+            <p>Expo, React Native, Cross-platform Dev</p>
+          </a>
+          <a href="detail.html?id=backend" class="card-link skill-card glass">
+            <div class="skill-icon">🔥</div>
+            <h3>Backend</h3>
+            <p>Firebase Auth, Firestore, Cloud Functions</p>
+          </a>
+          <a href="detail.html?id=ai" class="card-link skill-card glass">
+            <div class="skill-icon">🧠</div>
+            <h3>AI & ML</h3>
+            <p>DeepSeek AI, API Integration, Prompt Engineering</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title centered">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="projects-grid">
+          <!-- Project 1: Go Guide -->
+          <a href="detail.html?id=goguide" class="card-link project-card glass">
+            <div class="project-img">
+              <img src="/goguide.webp" alt="Go Guide">
+            </div>
+            <div class="project-info">
+              <h3>Go Guide - AI Travel Planner</h3>
+              <p>A comprehensive travel companion that leverages DeepSeek AI for dynamic itinerary generation,
+                integrated with Firebase for real-time data sync and Expo for a seamless mobile experience.</p>
+              <div class="tags">
+                <span>Expo</span><span>Firebase</span><span>DeepSeek AI</span>
+              </div>
+            </div>
+          </a>
+          <!-- Project 2 -->
+          <a href="detail.html?id=quantumforce" class="card-link project-card glass">
+            <div class="project-img">
+              <img src="/quantumforce.png" alt="Quantum Force Agency">
+            </div>
+            <div class="project-info">
+              <h3>Quantum Force - Digital Agency</h3>
+              <p>A high-impact digital agency providing expert web development services and comprehensive social media
+                management for modern brands.</p>
+              <div class="tags">
+                <span>Web Dev</span><span>Social Media</span><span>Design</span>
+              </div>
+            </div>
+          </a>
+          <!-- Project 3: GrammCheck AI -->
+          <a href="detail.html?id=grammcheck" class="card-link project-card glass">
+            <div class="project-img">
+              <img src="/grammcheck.png" alt="GrammCheck AI">
+            </div>
+            <div class="project-info">
+              <h3>GrammCheck - AI Writing Assistant</h3>
+              <p>An AI-powered writing assistant that helps users detect and correct grammar mistakes in real-time for
+                professional communication.</p>
+              <div class="tags">
+                <span>AI</span><span>React</span><span>NLP</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-card glass">
+          <h2 class="section-title">Start a Project</h2>
+          <p>Have an idea? Let's bring it to life together.</p>
+          <form id="contact-form">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Tell me about your project" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Umair Ali All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>

@@ -32,29 +32,57 @@ window.addEventListener('DOMContentLoaded', () => {
 
   // CUSTOM CURSOR FOLLOWER
   const cursor = document.getElementById('cursor-follower');
-  if (cursor) {
-    gsap.set(cursor, { xPercent: -50, yPercent: -50 });
-    
-    document.addEventListener('mousemove', (e) => {
-      gsap.to(cursor, {
-        x: e.clientX,
-        y: e.clientY,
-        duration: 0.15,
-        ease: 'power2.out'
-      });
-    });
+  const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
 
-    // HOVER STATES FOR CURSOR
-    const interactiveElements = document.querySelectorAll('a, button, .roadmap-item');
-    interactiveElements.forEach(el => {
-      el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
-      el.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
+  if (cursor) {
+    if (!isTouchDevice) {
+      gsap.set(cursor, { xPercent: -50, yPercent: -50 });
+      
+      document.addEventListener('mousemove', (e) => {
+        gsap.to(cursor, {
+          x: e.clientX,
+          y: e.clientY,
+          duration: 0.15,
+          ease: 'power2.out'
+        });
+      });
+
+      // HOVER STATES FOR CURSOR
+      const interactiveElements = document.querySelectorAll('a, button, .roadmap-item');
+      interactiveElements.forEach(el => {
+        el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
+        el.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
+      });
+    } else {
+      cursor.style.display = 'none';
+    }
+  }
+
+  // Mobile Menu Toggle (for mini-navbar on detail page)
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.querySelector('.nav-links'); // In case it exists on detail page or for consistency
+
+  if (menuToggle) {
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      // On detail page, we just have back button, but we might want a menu later.
+      // For now, if there's no nav-links, we don't do much but toggle the icon.
+      if (navLinks) {
+        navLinks.classList.toggle('active');
+        if (navLinks.classList.contains('active')) {
+          document.body.style.overflow = 'hidden';
+          lenis.stop();
+        } else {
+          document.body.style.overflow = '';
+          lenis.start();
+        }
+      }
     });
   }
 
   // BACKGROUND GLOW FOLLOW
   const bgGlow = document.getElementById('bg-glow');
-  if (bgGlow) {
+  if (bgGlow && !isTouchDevice) {
     document.addEventListener('mousemove', (e) => {
       gsap.to(bgGlow, {
         background: `radial-gradient(circle at ${e.clientX}px ${e.clientY}px, rgba(59, 130, 246, 0.08) 0%, transparent 80%)`,
@@ -66,10 +94,12 @@ window.addEventListener('DOMContentLoaded', () => {
   // FADE LOADER
   const loader = document.getElementById('page-loader');
   if (loader) {
-    setTimeout(() => {
-      loader.style.opacity = '0';
-      setTimeout(() => loader.style.display = 'none', 800);
-    }, 1000);
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        loader.style.opacity = '0';
+        setTimeout(() => loader.style.display = 'none', 800);
+      }, 500);
+    });
   }
 
   // MAGNETIC BACK BUTTON

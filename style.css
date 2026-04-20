@@ -324,8 +324,14 @@ h1, h2, h3 {
   overflow: hidden;
   display: flex;
   flex-wrap: wrap;
+  gap: 0.5rem;
   word-break: keep-all;
   hyphens: none;
+}
+
+.word {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 @media (max-width: 768px) {

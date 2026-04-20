@@ -140,7 +140,10 @@ ScrollTrigger.create({
 const heroTitle = document.querySelector('.hero-content h1');
 if (heroTitle) {
   const text = heroTitle.textContent;
-  heroTitle.innerHTML = text.split('').map(char => `<span class="char">${char === ' ' ? '&nbsp;' : char}</span>`).join('');
+  // Wrap characters inside words to prevent mid-word breaking
+  heroTitle.innerHTML = text.split(' ').map(word => 
+    `<span class="word">${word.split('').map(char => `<span class="char">${char}</span>`).join('')}</span>`
+  ).join(' ');
   
   gsap.from('.char', {
     duration: 1,

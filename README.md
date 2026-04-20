@@ -55,6 +55,21 @@ To create an optimized production build:
 npm run build
 ```
 
+## 📱 Mobile-First Experience (Google Pixel 8 Optimized)
+
+The portfolio has been meticulously optimized for mobile devices, particularly the Google Pixel 8. Key features include:
+
+- **Adaptive Navigation**: A custom-built hamburger menu with a premium glassmorphic overlay for effortless navigation on touch devices.
+- **Horizontal Flow Fixes**: All sections fit perfectly within the viewport, eliminating frustrating side-scrolling.
+- **Responsive Typography**: Headers use fluid scaling to look stunning on both 4K monitors and mobile screens.
+- **Touch-Optimized**: Custom cursor effects are automatically disabled on touch devices to ensure native performance.
+
+### 📸 Screenshots
+
+| Mobile View | Navigation Menu |
+| :---: | :---: |
+| ![Hero Mobile](./public/screenshots/hero_mobile.png) | ![Menu Mobile](./public/screenshots/menu_mobile.png) |
+
 ## 📂 Project Structure
 
 - `index.html`: Main landing page.

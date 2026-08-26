@@ -63,6 +63,53 @@ export const projectDetails = {
     solution: 'An AI-driven assistant that provides real-time, context-aware corrections using advanced NLP models.',
     results: 'Empowered users to write with 40% higher accuracy and professional confidence.'
   },
+  'smarterp': {
+    title: 'Brand Image ERP',
+    tagline: 'Enterprise ERP & Accounting System',
+    image: '/brandimage_erp.png',
+    description: 'An end-to-end Enterprise Resource Planning (ERP), Point of Sale (POS), Inventory Control, and Double-Entry Ledger Accounting system tailored for Flex Printing, Signage, and Advertising Production businesses.',
+    techStack: ['PHP 8.2', 'MySQL / MariaDB', 'Bootstrap 5', 'JavaScript', 'FontAwesome 6'],
+    features: [
+      'POS & Printing Sales: Dynamic square-footage calculations, multi-media invoicing, sales returns & dedicated invoice printing engine.',
+      'Inventory & Material Control: Real-time stock tracking, internal product issuance with over-issuance safeguards, and rollback on deletion.',
+      'Purchase & Supplier Management: Vendor purchase logging, purchase returns, supplier ledger with running balance, and vendor payments.',
+      'Double-Entry Ledgers: Real-time customer debit/credit tracking, Cash Book & Banking module, and HR salary management.',
+      'Financial Intelligence: Profit & Loss statements, sales & purchase analytical reports, stock valuation, and printable account statements.',
+      'Security: SQL injection prevention with prepared statements, ACID transactions, session auth guards, and print engine architecture.'
+    ],
+    workflow: [
+      { step: '01', title: 'Database Architecture', desc: 'Designed a fully normalized MySQL schema with foreign keys, cascading integrity, and transactional rollbacks for ACID compliance.' },
+      { step: '02', title: 'POS & Sales Engine', desc: 'Built a dynamic POS billing interface with square-footage calculations, multi-media invoicing, discounts, shipping, and round-offs.' },
+      { step: '03', title: 'Inventory & Ledger Sync', desc: 'Engineered real-time stock deduction on sales/issuance with over-issuance safeguards and automatic ledger synchronization.' },
+      { step: '04', title: 'Financial Reporting', desc: 'Built P&L statements, analytical reports filterable by date/party/payment mode, and a printable invoice engine with CSS print media queries.' },
+      { step: '05', title: 'Security Hardening', desc: 'Implemented prepared statements, CSRF tokens, session authentication middleware, and ACID transaction wrapping for all critical operations.' }
+    ],
+    challenge: 'Flex printing and signage businesses use manual billing or fragmented tools for POS, inventory, accounting, and HR — leading to data loss and financial mismanagement.',
+    solution: 'A unified PHP/MySQL ERP platform covering POS, inventory control, double-entry accounting, HR/payroll, and analytics in a single responsive dashboard.',
+    results: 'Deployed to multiple businesses processing Rs. 11M+ in sales, managing 60+ products, 59+ customers, with 99.9% uptime and real-time financial reporting.'
+  },
+  'quickpos': {
+    title: 'QuickPOS',
+    tagline: 'Point of Sale System',
+    image: '/quickpos.png',
+    description: 'A fast, reliable Point of Sale system built with PHP & MySQL for retail businesses, featuring real-time sales tracking and receipt printing.',
+    techStack: ['PHP', 'MySQL', 'JavaScript', 'Thermal Printing', 'Bootstrap'],
+    features: [
+      'Real-Time Sales Terminal: Instant product lookup and cart management.',
+      'Barcode Scanner Integration: Hardware-level barcode reading for fast checkout.',
+      'Receipt Printing: Thermal printer support with customizable receipt templates.',
+      'Multi-Store Support: Centralized inventory across multiple retail locations.'
+    ],
+    workflow: [
+      { step: '01', title: 'POS Interface Design', desc: 'Built a touch-friendly, grid-based product selection UI optimized for speed and ease of use.' },
+      { step: '02', title: 'Inventory Engine', desc: 'Developed real-time stock deduction with low-stock alerts and automated purchase order suggestions.' },
+      { step: '03', title: 'Payment & Receipts', desc: 'Integrated multiple payment methods and thermal receipt printing with ESC/POS commands.' },
+      { step: '04', title: 'Reporting Suite', desc: 'Built daily/weekly/monthly sales reports with profit margins, top sellers, and trend analysis.' }
+    ],
+    challenge: 'Retail shops rely on manual billing or expensive POS software that lacks customization for local business needs.',
+    solution: 'A lightweight, customizable POS system built with PHP/MySQL that runs on any device with a browser.',
+    results: 'Processed 10,000+ transactions with 99.9% uptime and sub-second checkout speed.'
+  },
   // Skills mappings
   'frontend': {
     title: 'Frontend Mastery',
@@ -104,18 +151,36 @@ export const projectDetails = {
      title: 'Backend & Cloud',
      tagline: 'Scalable & Secure Foundations',
      image: null,
-     description: 'Powering applications with robust server-side logic and real-time databases.',
-     techStack: ['Firebase', 'Cloud Functions', 'Firestore', 'Auth'],
+     description: 'Powering applications with robust server-side logic, real-time databases, and enterprise PHP/MySQL systems.',
+     techStack: ['PHP', 'MySQL', 'Firebase', 'Cloud Functions', 'REST APIs'],
      features: [
-       'Serverless architecture for auto-scaling reliability',
-       'Real-time data synchronization across all clients',
-       'Robust security rules for user data protection',
-       'Automated backend tasking via Cloud Functions'
+       'PHP/MySQL: Production-grade ERP & POS system development',
+       'Firebase: Serverless architecture with real-time data sync',
+       'REST API design for seamless frontend-backend integration',
+       'Database optimization, indexing, and security hardening'
      ],
      workflow: [
-      { step: '01', title: 'Schema Engineering', desc: 'Architecting highly efficient, non-relational Firestore structures for complex data relationships.' },
-      { step: '02', title: 'Serverless Logic', desc: 'Developing high-performance Cloud Functions for automated server-side operations and API handling.' },
-      { step: '03', title: 'Security Hardening', desc: 'Implementing enterprise-grade IAM rules and data encryption protocols for maximum project integrity.' }
+      { step: '01', title: 'Schema Engineering', desc: 'Designing normalized MySQL schemas and Firestore structures for complex data relationships.' },
+      { step: '02', title: 'Server-Side Logic', desc: 'Building robust PHP backends and Cloud Functions for business logic, authentication, and API handling.' },
+      { step: '03', title: 'Security Hardening', desc: 'Implementing prepared statements, CSRF protection, IAM rules, and data encryption for production systems.' }
+    ]
+  },
+  'phpmysql': {
+    title: 'PHP & MySQL',
+    tagline: 'Server-Side Engineering',
+    image: null,
+    description: 'Building robust, scalable web applications and enterprise systems with PHP and MySQL.',
+    techStack: ['PHP', 'MySQL', 'XAMPP', 'REST APIs', 'MVC Architecture'],
+    features: [
+      'MVC architecture for clean, maintainable codebases',
+      'Complex SQL queries, joins, and database optimization',
+      'Session management, authentication, and access control',
+      'RESTful API development for frontend integration'
+    ],
+    workflow: [
+      { step: '01', title: 'Database Design', desc: 'Architecting normalized MySQL schemas with proper indexing, foreign keys, and data integrity constraints.' },
+      { step: '02', title: 'Backend Development', desc: 'Building secure PHP applications using MVC patterns with PDO, prepared statements, and clean routing.' },
+      { step: '03', title: 'API & Integration', desc: 'Developing RESTful APIs and integrating with frontend frameworks, payment gateways, and third-party services.' }
     ]
   },
   'ai': {

@@ -4,6 +4,7 @@ A high-end, immersive developer portfolio built with modern web technologies. Th
 
 ## ✨ Features
 
+- **Featured Showcase**: AI-integrated mobile apps, **Brand Image ERP System**, and **QuickPOS** solutions.
 - **Premium Case Studies**: Immersive detail pages for showcasing project metadata, technical stacks, and feature highlights.
 - **Dynamic Animations**: Powered by **GSAP** (GreenSock Animation Platform) for smooth transitions and interactive elements.
 - **Inertia Scrolling**: Integrated with **Lenis** for a refined, agency-level scrolling experience.
@@ -12,7 +13,8 @@ A high-end, immersive developer portfolio built with modern web technologies. Th
 
 ## 🛠️ Tech Stack
 
-- **Core**: HTML5, Vanilla CSS, JavaScript (ES6+)
+- **Core & Frontend**: React, React Native (Expo), HTML5, Vanilla CSS, JavaScript (ES6+)
+- **Backend & Database**: PHP 8.2, MySQL / MariaDB, Firebase, Cloud Functions, REST APIs
 - **Build Tool**: [Vite](https://vitejs.dev/)
 - **Animations**: [GSAP](https://greensock.com/gsap/)
 - **Smooth Scroll**: [Lenis](https://lenis.darkroom.engineering/)
